@@ -1,0 +1,63 @@
+.tasks-page {
+  h1 {
+    font-size: 30px;
+  }
+  p {
+    margin: 16px 0;
+    color: #71778a;
+    line-height: 1.6;
+  }
+  &__heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  &__filters {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+    label {
+      display: grid;
+      gap: 7px;
+    }
+    select {
+      padding: 10px;
+      border: 1px solid #d9d3e5;
+      border-radius: 7px;
+      background: white;
+    }
+  }
+  &__list {
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+    li {
+      padding: 20px;
+      background: white;
+      border: 1px solid #e1dcec;
+      border-radius: 10px;
+      overflow-wrap: anywhere;
+    }
+    a {
+      color: #6651ac;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    p {
+      font-size: 12px;
+      margin-bottom: 0;
+    }
+  }
+  &__pagination {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 25px;
+  }
+}

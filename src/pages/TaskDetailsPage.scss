@@ -1,0 +1,20 @@
+.task-details-page {
+  background: white;
+  border: 1px solid #e1dcec;
+  border-radius: 14px;
+  padding: 28px;
+  overflow-wrap: anywhere;
+  h1 {
+    margin: 25px 0;
+  }
+  p {
+    margin: 15px 0;
+    line-height: 1.6;
+  }
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+  }
+}
